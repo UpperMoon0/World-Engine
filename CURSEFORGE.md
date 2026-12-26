@@ -10,18 +10,6 @@ World Engine is a performance addon for [Sable](https://www.curseforge.com/minec
 - **More efficient synchronization:** reduces unnecessary position updates between the server and clients.
 - **Preserved simulation quality:** keeps Sable's configured physics substeps and solver settings.
 
-## Benchmark results
-
-In a comparison of **World Engine 0.1.1 against stock Sable 2.0.5**, total process CPU usage fell **11–40%** and median server tick time fell **23–63%** across five tested scenarios. The 95th-percentile server tick time (p95) fell **30–60%**.
-
-![World Engine 0.1.1 benchmark against stock Sable](https://raw.githubusercontent.com/UpperMoon0/World-Engine/main/docs/benchmarks/2026-10-04-c38bf71/world-engine-0.1.1.png)
-
-The tests covered an idle world, 64 and 256 supported physics bodies, 64 active bodies, and 64 bodies with terrain edits. Each scenario used five paired trials on fresh Minecraft 1.21.1 NeoForge dedicated servers, with 300 warmup ticks and 300 measured ticks per run.
-
-These results measure version **0.1.1**. Performance varies with your world and hardware; the tests do not measure client FPS, total RAM usage, or every ship and addon combination.
-
-See the [full results and raw measurements](https://github.com/UpperMoon0/World-Engine/blob/main/docs/benchmarks/2026-10-04-c38bf71/README.md) and [benchmark method](https://github.com/UpperMoon0/World-Engine/blob/main/BENCHMARKS.md).
-
 ## Requirements
 
 - Minecraft 1.21.1

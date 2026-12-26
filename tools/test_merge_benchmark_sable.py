@@ -1,20 +1,37 @@
 import copy
-import gzip
 import json
 from pathlib import Path
 import tempfile
 import unittest
 from benchmark_sable import SCENARIOS, summarize
 from merge_benchmark_sable import merge
+from test_benchmark_sable import sample
+
+
+def synthetic_run(scenario, trial, engine):
+    count = 0 if scenario == "idle" else 256 if scenario == "supported256" else 64
+    row = sample(engine)
+    row.update(scenario=scenario, runId=f"{scenario}-{trial}-{engine}",
+               bodies=count, warmupTicks=300, measuredTicks=300,
+               finalPoses=[dict(x=i, y=1, z=0) for i in range(count)],
+               samples=[dict(row["samples"][0], tick=i, tickMs=trial + 1) for i in range(300)])
+    if engine == "worldengine":
+        row["mods"].append("worldengine:0.1.1")
+    return row
 
 
 class ShardEvidenceTests(unittest.TestCase):
     def setUp(self):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
-        root = Path(__file__).resolve().parents[1] / "docs/benchmarks/2026-10-04"
-        self.data = json.loads(gzip.decompress((root / "result.json.gz").read_bytes()))
-        self.manifest = json.loads(gzip.decompress((root / "inputs.json.gz").read_bytes()))
+        runs = [synthetic_run(scenario, trial, engine) for scenario in SCENARIOS
+                for trial in range(5) for engine in ("sable", "worldengine")]
+        self.data = dict(schema=1, pass_=True, sourceDirty=False, profiled=False,
+                         nativeMode="checked-in-release-bundle", sourceHead="synthetic",
+                         runId="test", host="test", runs=runs)
+        bundle = ("worldengine_rapier/src/main/resources/natives/"
+                  "worldengine_rapier/worldengine_rapier_binaries.zip.l4z")
+        self.manifest = {"gradle.properties": "synthetic", bundle: "fixture"}
         self.paths = []
         for scenario in SCENARIOS:
             folder = Path(self.directory.name) / scenario

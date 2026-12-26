@@ -4,7 +4,7 @@ This matrix is the release gate for the fork-to-addon conversion. “Migrated”
 
 | Plan work | Addon mechanism | Status |
 |---|---|---|
-| Phase 0 benchmark matrix and profiler correction | Native Criterion benches and `worldengine_rapier/BENCHMARKING.md` | Migrated |
+| Phase 0 benchmark matrix and profiler correction | Native Criterion benches | Migrated |
 | O(N) spatial queries | Incremental addon-owned section/body index plus native sparse index | Migrated |
 | Array-map and small-structure scaling | Optimized provider uses primitive hash maps/sets | Migrated |
 | Selective CCD and one normal step | Native per-body tier/CCD logic plus active-set scheduler mixin | Migrated |

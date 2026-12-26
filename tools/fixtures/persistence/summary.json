@@ -1,0 +1,548 @@
+{
+  "summary": [
+    {
+      "extraDimensions": 0,
+      "engine": "sable",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    },
+    {
+      "extraDimensions": 0,
+      "engine": "worldengine",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    },
+    {
+      "extraDimensions": 1,
+      "engine": "sable",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    },
+    {
+      "extraDimensions": 1,
+      "engine": "worldengine",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    },
+    {
+      "extraDimensions": 2,
+      "engine": "sable",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    },
+    {
+      "extraDimensions": 2,
+      "engine": "worldengine",
+      "trials": 5,
+      "ticks.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "ticks.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "ticks.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "ticks.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "ticks.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.wallMs": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 6.0,
+        "q1": 3.0,
+        "q3": 5.0
+      },
+      "saves.cpuMs": {
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5,
+        "q1": 0.5,
+        "q3": 0.5
+      },
+      "saves.allocatedBytes": {
+        "median": 100.0,
+        "min": 100.0,
+        "max": 100.0,
+        "q1": 100.0,
+        "q3": 100.0
+      },
+      "saves.p95Ms": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "saves.maxMs": {
+        "median": 5,
+        "min": 3,
+        "max": 7,
+        "q1": 4,
+        "q3": 6
+      },
+      "processCpuMsPerTick": {
+        "median": 0.03333333333333333,
+        "min": 0.03333333333333333,
+        "max": 0.03333333333333333,
+        "q1": 0.03333333333333333,
+        "q3": 0.03333333333333333
+      }
+    }
+  ],
+  "excludedAttempts": [
+    {
+      "discardedBaseline": "synthetic-15-sable-measure",
+      "failedLaunch": "synthetic-failure"
+    }
+  ],
+  "evidenceArchive": "synthetic.zip",
+  "evidenceArchiveSha256": "90128f75133ccd9f29a034cac00b409f1029fd54c259abf9f890d2e27635048b",
+  "measurementCount": 30,
+  "restartCount": 4,
+  "archivedFiles": {
+    "failed-port-attempt.json": "3c191006fd26cb0f37d209cd2d4a4f8749153dd0d49dbb7d84dfaba3bb347aeb",
+    "result.json": "0500275779de95f1527ba28b22348fed78ecf306b28fbae6dc47357c82c756e9",
+    "run-0.log.gz": "07a3e009ee77c7e88d0ec60bf8d4990515c81a43a7827af2ec65d77786fb1c75",
+    "run-1.log.gz": "9ed43c9af55430174765afac6815235f4923a201f8ead23417b0e9ea9ab6fc27",
+    "run-2.log.gz": "8ce0225ca83fef2b07bc4107ba6f0e97866515d06078e6b9dc758c791458d3e6",
+    "run-3.log.gz": "1bf15a6aa1ee36a4e028754b2d4c40fc1818f5a9750d6e840228118f8b08ab5e",
+    "run-4.log.gz": "7936f6f2c277c1c53b2d887a2f5d301db69c05faca4cf9c374dd9ffad99b2598",
+    "run-5.log.gz": "c29ed8b15f5ebaa7eca5aab7a6a01f83fd61f2b9b7534ffce498d7573516e8f1",
+    "run-6.log.gz": "eb86a8a1bb4aecadaff97d26b41f429d4e0b3f021ab2133886c27388234b3f2b",
+    "run-7.log.gz": "ed81060d80a4159afb5aebde461c96ec02b3ece4f6ef6846c83b21fdd286f78f",
+    "run-8.log.gz": "8f745697e0d13ef28642703f6822c58d534479e9555f769c9e45ba9d36ba7b92",
+    "run-9.log.gz": "713ecd5d108d3bc8bb3e3560ac721bd0d6d838dabaeee34103b99c1c8e49cc9d",
+    "run-10.log.gz": "8796f2c0dbe59f3786a3390d31ae3ad678581f041c04f173053a4238ce66333b",
+    "run-11.log.gz": "5c06bd7921bcc6677e349ea006fa5c2a95e6007d96c2147695ddd5eaf4cda63d",
+    "run-12.log.gz": "ca3926273a0cefe69ceffae112184a8ce5c106897ecce973b48dd799cc97f28b",
+    "run-13.log.gz": "89d194eb5c549341f342b8de7dc47d942cd65b5799a9e5c0a2a5387a5789b8a1",
+    "run-14.log.gz": "0cd5556f63172f65b48f6367d27e7fe536cf1b5bcde8f029b51e9acacd2c21d3",
+    "run-15.log.gz": "6449b468387d17df1a370e694402e9697c678e3b0d564f6f9a0f8258d4b86913",
+    "run-16.log.gz": "ee42ec13ad9f47f62fa63bc02c11901ec5a45bc731b0bcc20510a031e43e0214",
+    "run-17.log.gz": "23f81b207a007c9ad85c5c658836953e81b5393e0df9292b2b34f04403092ac6",
+    "run-18.log.gz": "ac8e2aab6ba2b431f4cd54302087412236f14e2e7a634f16fe95f41a6f00326c",
+    "run-19.log.gz": "da28d8683e6f20a62b8504f278f4caa450ee05d472d5642dd92d41abf31f5d16",
+    "run-20.log.gz": "4d7eb5372c6229a89521ac9452936a7bc4d31a7ca815c68dae2070cda1458e2e",
+    "run-21.log.gz": "137be5dfc9c7b59ba1d06defe591a3132d232cd11f5d4d09c0076be080d97ff2",
+    "run-22.log.gz": "12f1719893c4c3a336f0fd6b10c95da70df032a7a205a0becbc6a6cc12743032",
+    "run-23.log.gz": "9b22d15787e116a730017539f9dfebcecc96b6f475f24a71543a8bca2dc1f860",
+    "run-24.log.gz": "510cb5b895c660956b7b1978f560d670f5959a18032e0ee16d9fbb6bd76e6bf9",
+    "run-25.log.gz": "20bd5e826d927e20e84df07b076938a2e78b3455cab9ba4ce8b687caf96a52cc",
+    "run-26.log.gz": "a2dd259c97299ba4dda2c25be5160bce219fc85d45a66b2565fe5cdeeb4af1d2",
+    "run-27.log.gz": "5a78a21338ea70a5aac91cf3a3b0e3d5a7799362450d0ef6be968d6f9696c04d",
+    "run-28.log.gz": "fea9334fd271fab37f6410a4b67ee78a445e4fbde83202c69b8ceb159b56ac37",
+    "run-29.log.gz": "4a946b003a1d46fbd4d3a74497c73932c3b6037cef8d0ce237a7e6452a47b379",
+    "run-30.log.gz": "072dd4aa12a2a0f7b3217f80272a8177830d002408d48f3f3e791da3a1a57ef5",
+    "run-31.log.gz": "c2a253adabb0f5da80f31dec0332d700b8c6521c16336409bfcb01e2f0068a4e",
+    "run-32.log.gz": "27e30e4f7c862ec7b6e5128f21b3c394e4caaf6e57875ddf57ba634eaf1a307b",
+    "run-33.log.gz": "a5f9b41ccecc4abe4329a554b3ccb8f213db503d471f812fa17a828ff19a37ae",
+    "run-34.log.gz": "d1b8668d8711946e60faf74e39df23a1e68248d65e16e8087f54ba95e0a0eaba",
+    "run-35.log.gz": "47916e7bd29ce76ca0dd5cc185155801bee30b18773a4d4e8114cb01d96fcc2c",
+    "run-36.log.gz": "e2fffd225ffbb4867b119bf0a79800b2134d8cec5a200945f39498f828edd958",
+    "run-37.log.gz": "fc496fe94fbc9df94608c3394ae9c9a1c27ca1f483f56642ac750f000dcf1497"
+  }
+}

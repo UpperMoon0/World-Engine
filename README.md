@@ -17,36 +17,6 @@ It keeps Sable's configured physics substeps and solver settings. Its optimizati
 
 The full technical migration is documented in [MIGRATION.md](MIGRATION.md).
 
-## Empty-dimension benchmark: 0.1.3 vs stock Sable
-
-Five alternating pairs at each of 1, 16 and 64 extra empty dimensions reduced
-median idle-tick latency 54–79% and process CPU 30–45% on the measured Windows
-NeoForge server. Whole-world save latency was 16–20% higher, with a worse
-64-dimension save p95. These results compare the complete addon with stock Sable;
-they do not establish uniformly faster saves or isolate this change from earlier
-physics optimizations. See the [full report and raw evidence](docs/benchmarks/2026-10-14-59cf28e/README.md).
-
-## Benchmark: 0.1.1 vs stock Sable
-
-Five paired trials per workload on Minecraft 1.21.1 NeoForge used 50 fresh server
-processes, each with 300 warmup and 300 measured ticks. Total process CPU fell
-11–40% and p95 tick latency fell 30–60% across the five fixtures. Server-thread
-Java allocation fell 2–35% in body workloads and was unchanged when idle.
-
-![World Engine 0.1.1 benchmark against stock Sable](docs/benchmarks/2026-10-04-c38bf71/world-engine-0.1.1.png)
-
-Median tick latency fell 23–63%. Server-thread CPU fell 3–57%, including 2.6%
-for active bodies. All six reported median measures improved across the five
-fixtures except idle allocation, which was unchanged. These results measure
-revision `c38bf71`. Each workload's five pairs share one CI runner; workloads run
-on separate runners and are compared individually. They do not establish that
-every individual tick or every possible workload is faster.
-
-See the [complete results and raw evidence](docs/benchmarks/2026-10-04-c38bf71/README.md),
-[successful comparison run](https://github.com/UpperMoon0/World-Engine/actions/runs/37157084961),
-and [benchmark protocol](BENCHMARKS.md). These dedicated-server fixtures do not
-measure client FPS, retained RAM, arbitrary large ships or every addon.
-
 ## Requirements
 
 - Minecraft 1.21.1
@@ -82,7 +52,6 @@ The normal build packages the checked-in native binaries. Rebuilding every relea
 
 Correctness tests run as part of `build`. Query crossover benchmarks are opt-in through `:common:jmh`.
 
-For the real dedicated-server comparison against stock Sable, see [BENCHMARKS.md](BENCHMARKS.md).
 Native and query microbenchmarks alone do not establish an in-game speedup.
 
 ## Releases and support

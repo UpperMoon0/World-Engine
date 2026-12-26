@@ -1,4 +1,4 @@
-"""Keep the compact historical report verifiable without launching a server."""
+"""Check a synthetic report and archive without launching a server."""
 import hashlib
 import json
 from pathlib import Path
@@ -8,7 +8,7 @@ import zipfile
 from benchmark_persistence import compare_pair, summarize, validate
 
 
-REPORT = Path(__file__).resolve().parents[1] / "docs/benchmarks/2026-10-14-59cf28e"
+REPORT = Path(__file__).resolve().parent / "fixtures/persistence"
 
 
 class PersistenceReportTests(unittest.TestCase):
